@@ -1,33 +1,66 @@
-# Hell Furnace Mod (Fabric 1.21.1)
+# 🔥 Hell Furnace: The Heat of the Abyss
 
-A functional Minecraft mod that adds the **Hell Furnace** — a specialized furnace that runs on nether heat instead of traditional fuel.
+![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-Fabric-lightgrey)
+![License](https://img.shields.io/badge/License-MIT-orange)
 
-## Features
-- **Hell Furnace Block**: A new block that smelts items without needing coal or wood.
-- **Unique Ignition Mechanic**: The furnace must be lit using **Flint and Steel** or a **Fire Charge**.
-- **Efficiency**: Smelts items at standard speed as long as it's lit.
-- **Custom GUI**: Simplified interface with only Input and Output slots.
-
-## Crafting Recipe
-The Hell Furnace can be crafted using the following pattern in a 3x3 crafting table:
-- **Top Row**: Stone, Stone, Stone
-- **Middle Row**: Stone, (Empty), Stone
-- **Bottom Row**: Stone, Netherrack, Stone
-
-## Usage
-1. Place the Hell Furnace block.
-2. Right-click the block with **Flint and Steel** (consumes durability) or a **Fire Charge** (consumes item) to light it.
-3. Open the GUI and place items in the top slot.
-4. The furnace will process items automatically as long as the `LIT` state is active.
-
-## Installation
-- Requires **Fabric Loader** and **Fabric API** for Minecraft 1.21.1.
-- Download the latest JAR from the releases section and place it in your `mods` folder.
-
-## Development
-This mod is built using the Fabric development environment.
-- Build the project: `./gradlew build`
-- Run the client for testing: `./gradlew runClient`
+**Hell Furnace** — это не просто очередной блок для переплавки. Это мощное устройство, использующее первобытную энергию Незера для обработки ваших ресурсов. Забудьте об угле и бесконечной вырубке лесов ради топлива. Настало время обуздать само пламя Преисподней!
 
 ---
-*Created by Alex*
+
+## 🌑 Описание проекта
+
+Многие века кузнецы Minecraft искали способ плавить руду без использования древесины и угля. Ответ был найден в глубинах Незера. Объединив обычный камень с незераком, ученые получили **Адскую печь**.
+
+Эта печь не потребляет топливо в привычном понимании. Вместо того чтобы подбрасывать дрова, вы "пробуждаете" дремлющий в ней жар с помощью искры. Однажды зажженная, она будет плавить ваши ресурсы до тех пор, пока внутри неё горит адское пламя.
+
+---
+
+## ⚡ Особенности и Механики
+
+### 🧪 Энергия без границ
+Печь полностью лишена слота для топлива. Она работает напрямую от состояния блока `LIT`. 
+*   **Экономия:** Больше не нужно тратить стаки угля на переплавку булыжника.
+*   **Эстетика:** В активном состоянии печь излучает мягкий, зловещий свет, идеально подходящий для темных кузниц.
+
+### 🧨 Ритуал зажигания
+Печь — это капризный механизм. Она не начнет работу сама по себе.
+*   **Огниво:** Классический способ. Нажмите ПКМ, чтобы высечь искру.
+*   **Огненный заряд:** Для тех, кто ценит мощь. Мгновенно активирует печь, поглощая заряд.
+
+### 🧩 Минимализм в интерфейсе
+Мы убрали всё лишнее. GUI содержит только два слота: **Вход** для сырья и **Выход** для готового продукта. Чистота и функциональность.
+
+---
+
+## 🛠 Инженерная схема (Крафт)
+
+Чтобы воссоздать эту технологию, вам понадобятся стандартные материалы и частичка Незера:
+
+```text
+[ Камень ] [ Камень  ] [ Камень ]
+[ Камень ] [  ПУСТО  ] [ Камень ]
+[ Камень ] [Незерак ] [ Камень ]
+```
+*(Камень по периметру, Незерак в основании)*
+
+---
+
+## 📖 Как пользоваться
+
+1. **Установка:** Поставьте блок в удобном месте.
+2. **Активация:** Возьмите в руку `Flint and Steel` и кликните правой кнопкой мыши по блоку.
+3. **Производство:** Положите руду, еду или песок в верхний слот. Процесс начнется мгновенно!
+4. **Статус:** Если печь перестала светиться — просто зажгите её снова.
+
+---
+
+## 📥 Требования
+
+Для работы этой древней технологии вам потребуется:
+*   **Fabric Loader** (Minecraft 1.21.1)
+*   **Fabric API**
+
+---
+*Разработано с душой специально для истинных мастеров выживания.*
+**Автор: Alex**
