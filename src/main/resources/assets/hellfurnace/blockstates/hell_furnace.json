@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "hellfurnace:block/hell_furnace" },
+    "lit=true": { "model": "hellfurnace:block/hell_furnace_lit" }
+  }
+}

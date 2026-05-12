@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "S S",
+    "SNS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:stone" },
+    "N": { "item": "minecraft:netherrack" }
+  },
+  "result": {
+    "id": "hellfurnace:hell_furnace",
+    "count": 1
+  }
+}

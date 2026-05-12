@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "hellfurnace",
+  "version": "1.0.0",
+  "name": "Hell Furnace",
+  "description": "A furnace that smells from the heat of the nether.",
+  "authors": [
+    "Alex"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/fabricmc/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/hellfurnace/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.hellfurnace.HellFurnaceMod"
+    ],
+    "client": [
+      "com.example.hellfurnace.HellFurnaceClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
